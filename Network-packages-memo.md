@@ -55,7 +55,7 @@
   usr/sbin/clockdiff
   usr/sbin/tracepath
   usr/sbin/tracepath6
-  usr/bin/traceroute6
+  usr/bin/traceroute6 --> traceroute パッケージで対応
 ```
 
 ## net_tools
