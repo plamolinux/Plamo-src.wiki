@@ -1,4 +1,4 @@
-Perlの site_{lib,arch} と vendor_{lib,arch} をきちっとわけてみました。
+Perlの site_{lib,arch} と vendor_{lib,arch} をきちっとわけてみました。公式パッケージではパスに perl のバージョン番号が入りません。
 
 perl 5.24.0 の configure options
 ```
