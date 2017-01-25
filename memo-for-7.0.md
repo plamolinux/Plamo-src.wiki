@@ -1,3 +1,5 @@
 # Memo for 7.0
-* dosfstools って 00_base に必要?
+* 00_base に必要?
+  * dosfstools
+  * eject
 * ed が lzip 形式とかでしか配布されてないので 01_minimum/lzip 追加 (01 でいいかどうかは考えないと)
