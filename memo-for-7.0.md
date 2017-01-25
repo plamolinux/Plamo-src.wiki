@@ -2,4 +2,5 @@
 * 00_base に必要?
   * dosfstools
   * eject
+  * fbset
 * ed が lzip 形式とかでしか配布されてないので 01_minimum/lzip 追加 (01 でいいかどうかは考えないと)
