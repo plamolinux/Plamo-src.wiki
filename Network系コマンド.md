@@ -32,3 +32,10 @@ usr/bin/talk
 usr/bin/whois
 ```
 * 00_base/iputils
+```
+bin/ping
+usr/bin/arping
+usr/bin/clockdiff
+usr/bin/tracepath
+usr/bin/tracepath6
+```
