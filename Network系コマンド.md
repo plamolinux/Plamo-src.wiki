@@ -21,4 +21,14 @@ bin/domainname
 ```
 
 * 00_base/inetutils => netkit_combo 代替
+```
+usr/bin/tftp
+usr/bin/rsh
+usr/bin/rlogin
+usr/bin/rcp
+usr/bin/telnet
+usr/bin/ftp
+usr/bin/talk
+usr/bin/whois
+```
 * 00_base/iputils
