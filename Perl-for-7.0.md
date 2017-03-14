@@ -1,5 +1,13 @@
 Perlの site_{lib,arch} と vendor_{lib,arch} をきちっとわけてみました。公式パッケージではパスに perl のバージョン番号が入りません。
 
+perl module のパッケージ作成の際は
+
+```
+perl Makefile.PL INSTALLDIRS=vendor
+```
+
+でおねがいします。
+
 perl 5.24.0 の configure options
 ```
     if [ $arch = "x86_64" ]; then
