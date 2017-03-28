@@ -25,8 +25,8 @@ plamobuild_functions.sh に必要な Interface
 * リンクの刈り取り (should)
   1. シンボリックリンクを削除
   2. リンクと同名の空ファイルを touch
-  3. install/doinst.sh で 2 で作成した空ファイルを削除し、1 で削除したリンクを復活させる処理を行う
-  * `makepkg` にも同じ処理があるので必須ではないが、2 の処理を入れることでパッケージのファイル一覧でリンクの存在が確認できるようになる
+  3. install/doinst.sh で 2 で作成した空ファイルを削除し、i で削除したリンクを復活させる処理を行う
+  * `makepkg` にも同じ処理があるので必須ではないが、ii の処理を入れることでパッケージのファイル一覧でリンクの存在が確認できるようになる
   * `/sbin, /bin, /usr/sbin, /usr/bin, /lib, /usr/lib, /lib64, /usr/lib64, $mandir/man?, $infodir` に対して (以下の `prune_symlinks`) を実行
 
 ## Should
