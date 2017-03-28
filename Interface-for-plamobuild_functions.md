@@ -1,4 +1,4 @@
-plamobuild_functions.sh に必要な Interface
+plamobuild_functions.sh に必要な Interface。7.0 用のものをベースに書いてます。
 
 ## Must
 
