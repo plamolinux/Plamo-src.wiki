@@ -1,6 +1,6 @@
 plamobuild_functions.sh に必要な Interface。7.0 用のものをベースに書いてます。
 
-* *Must*な処理は make\_PlamoBuild.py で作成されるビルドスクリプト内で呼ばれるので定義が必須
+* **Must**な処理は make\_PlamoBuild.py で作成されるビルドスクリプト内で呼ばれるので定義が必須
 * それ以外は plamobuild\_functions 内部で呼ばれているので定義しておいたほうが良さそうなもの
 
 ## Must
