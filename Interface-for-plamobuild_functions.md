@@ -58,7 +58,9 @@ plamobuild_functions.sh に必要な Interface。7.0 用のものをベースに
 ### verify_sig_auto
 * `wget --spider` でソースと同じ場所のハッシュ・署名ファイルを探してダウンロードする (must)
 * ハッシュ・署名の確認 (must)
+* plamobuild_functions.sh 内部から呼ばれている 
 
 ### verify_specified_sig
 * `verify` で指定したハッシュ・署名ファイルをダウンロードする (must)
 * ハッシュ・署名の確認 (must)
+* plamobuild_functions.sh 内部から呼ばれている 
