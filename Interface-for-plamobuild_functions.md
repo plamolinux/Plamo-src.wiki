@@ -1,7 +1,8 @@
 plamobuild_functions.sh に必要な Interface。7.0 用のものをベースに書いてます。
 
 * **Must**な処理は make\_PlamoBuild.py で作成されるビルドスクリプト内で呼ばれるので定義が必須
-* それ以外は plamobuild\_functions 内部で呼ばれているので定義しておいたほうが良さそうなもの
+* Should は plamobuild_functions 内部で呼ばれている、Plamo で伝統的に行っている処理 (ただ、同じ処理で plamobuild_functions 内の呼び出しを書き換えれば必ずしも必須でもなさそうだけど、やってる処理は行うのが望ましい)
+* Optional は plamobuild_functions 内部で呼ばれている、パッケージメンテナが必要と思えば追加しといたほうが良いオプショナルな処理 (スクリプト内でやらなくても手動で別途やるべき)
 
 ## Must
 
