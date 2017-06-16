@@ -4,6 +4,8 @@
 
 * 00_base だけで最低限起動する環境にしたい。
 * 02_devel まで入れたら最低限パッケージ作成ができる (00,01のパッケージは02まで入れたら基本はいけるように←あまり厳密ではないけど)
+  * 06_ext/docbook.txz, 06_ext/perl_append.txz/perl_SGMLSpm を 02_devel へ
+* 06_ext/docbook.txz/libxslt は 02_devel か 03_libs あたりへ
 
 ## お伺い
 
