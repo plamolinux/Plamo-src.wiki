@@ -7,6 +7,13 @@
   * 06_ext/docbook.txz, 06_ext/perl_append.txz/perl_SGMLSpm を 02_devel へ
 * 06_ext/docbook.txz/libxslt は 02_devel か 03_libs あたりへ
 
+```
+・パッケージ数も半分くらいに減量したい
+  - plamo以下はできるだけ減らして，contribを充実させる
+  - 今までは「メンテナの趣味」でplamo以下に入れてたパッケージも，
+    ニーズが少ないものはcontribへ移動
+```
+
 ## お伺い
 
 * /var/run -> /run にしませんか?
