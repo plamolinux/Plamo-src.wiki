@@ -20,7 +20,7 @@ perl 5.24.0 の configure options
        -des \
        -Dprefix=/usr \
        -Dvendorprefix=/usr \
-       -Dprivlib=/usr/share/perl5 \
+       -Dprivlib=/usr/share/perl5/core_perl \
        -Darchlib=/usr/${libdir}/perl5 \
        -Dsitelib=/usr/share/perl5/site_perl \
        -Dsitearch=/usr/${libdir}/perl5/site_perl \
