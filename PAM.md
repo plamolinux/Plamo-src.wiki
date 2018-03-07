@@ -222,3 +222,12 @@ session   include     system-session
 
 ## xscreensaver
 現状どおり
+
+## sudo
+変更
+```
+auth            include         system-auth
+account         include         system-account
+password        include         system-password
+session         include         system-session
+```
