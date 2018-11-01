@@ -6,3 +6,9 @@ icuを更新するとライブラリバージョンが変わるため、依存�
 1. boost
 1. harfbuzz
 1. libical
+1. js52
+
+あとは
+1. firefox
+1. thunderbird
+1. node
