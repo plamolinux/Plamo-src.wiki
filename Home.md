@@ -1,8 +1,14 @@
 Welcome to the Plamo-src wiki!
 
+# メモ
+
+* [[icuの更新]]
+
+# メンテしてない文書
+
 * [[Interface-for-plamobuild_functions]] ... 一応 7.0 用の plamobuild_functions をベースに書いてます
 
-# for 7.0
+## for 7.0
 
 * [[Category-for-7.0]]
 * [[Perl-for-7.0]]
