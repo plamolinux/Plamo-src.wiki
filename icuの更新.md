@@ -5,6 +5,4 @@ icuを更新するとライブラリバージョンが変わるため、依存�
 1. qt5
 1. boost
 1. harfbuzz
-1. firefox
-1. thunderbird
 1. libical
