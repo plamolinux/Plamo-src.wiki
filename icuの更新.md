@@ -10,6 +10,7 @@ icuを更新するとライブラリバージョンが変わるため、依存�
 7. node
 8. postfix
 9. dovecot
+10. php
 
 あとは
 1. firefox
