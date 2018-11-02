@@ -11,6 +11,7 @@ icuを更新するとライブラリバージョンが変わるため、依存�
 8. postfix
 9. dovecot
 10. php
+11. texlive
 
 あとは
 1. firefox
