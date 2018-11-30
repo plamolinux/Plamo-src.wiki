@@ -3,6 +3,7 @@ Welcome to the Plamo-src wiki!
 # メモ
 
 * [[icuの更新]]
+* [[popplerの更新]]
 
 # メンテしてない文書
 
