@@ -5,7 +5,7 @@
 * atril
 * evince
 * tumbler
-* graphviz
+* ~~graphviz~~
 * gimp
 * inkscape
 * cups
