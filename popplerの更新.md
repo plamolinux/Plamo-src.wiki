@@ -8,5 +8,5 @@
 * ~~graphviz~~
 * gimp
 * inkscape
-* cups
+* cups-filter
 * texlive
