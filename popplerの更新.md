@@ -8,5 +8,7 @@
 * ~~graphviz~~
 * gimp
 * inkscape
+* mupdf
+* qpdf
 * cups-filter
 * texlive
