@@ -2,7 +2,7 @@
 
 影響出そうなもの
 
-* atril
+* ~~atril~~
 * evince
 * tumbler
 * ~~graphviz~~
