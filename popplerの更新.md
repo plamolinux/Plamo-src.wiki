@@ -7,7 +7,7 @@
 * tumbler
 * ~~graphviz~~
 * gimp
-* inkscape
+* ~~inkscape~~
 * mupdf
 
 * cups-filter
