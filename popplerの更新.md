@@ -3,12 +3,13 @@
 影響出そうなもの
 
 * ~~atril~~
-* evince
+* ~~evince~~
 * tumbler
 * ~~graphviz~~
 * gimp
 * inkscape
 * mupdf
-* qpdf
+
 * cups-filter
+  * qpdf (cups-filterが要求するバージョンに上げる必要があるかも）
 * texlive
