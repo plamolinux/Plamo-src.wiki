@@ -2,9 +2,7 @@
 
 影響出そうなもの
 
-* ~~atril~~
 * ~~evince~~
-* tumbler
 * ~~graphviz~~
 * ~~inkscape~~
 * cups-filter
