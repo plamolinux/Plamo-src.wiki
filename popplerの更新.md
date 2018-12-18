@@ -6,7 +6,6 @@
 * ~~evince~~
 * tumbler
 * ~~graphviz~~
-* gimp
 * ~~inkscape~~
 * mupdf
 
