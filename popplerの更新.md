@@ -7,8 +7,6 @@
 * tumbler
 * ~~graphviz~~
 * ~~inkscape~~
-* mupdf
-
 * cups-filter
   * qpdf (cups-filterが要求するバージョンに上げる必要があるかも）
 * texlive
