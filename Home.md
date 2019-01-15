@@ -4,6 +4,7 @@ Welcome to the Plamo-src wiki!
 
 * [[icuの更新]]
 * [[popplerの更新]]
+* [[glibc更新]]
 
 # メンテしてない文書
 
