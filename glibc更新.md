@@ -8,3 +8,4 @@
 * ld.so.conf に直接書くのでなく、/etc/ld.so.conf.d/ 以下のファイルに書く
   * libreOffice
   * texlive
+* libidn2 を作る（glibc が国際化ドメイン使うときに使う。実行時の依存性らしい）
