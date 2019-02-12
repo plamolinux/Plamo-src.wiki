@@ -8,3 +8,4 @@
 * libao
 * libmatemixer
 * alsa_plugins
+* libcanberra
