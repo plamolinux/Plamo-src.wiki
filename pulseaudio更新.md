@@ -9,3 +9,4 @@
 * libmatemixer
 * alsa_plugins
 * libcanberra
+* mate_settings_daemon
