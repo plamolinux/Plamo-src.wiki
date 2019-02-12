@@ -7,3 +7,4 @@
 * mpg123
 * libao
 * libmatemixer
+* alsa_plugins
