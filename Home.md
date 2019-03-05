@@ -6,6 +6,7 @@ Welcome to the Plamo-src wiki!
 * [[popplerの更新]]
 * [[glibc更新]]
 * [[pulseaudio更新]]
+* [[Python3更新]]
 
 # メンテしてない文書
 
