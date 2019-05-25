@@ -1,3 +1,4 @@
+* [x] api-extensions.md
 * [ ]  gpgme 01
 * [ ]  libxml2 01
 * [ ]  Python 02
