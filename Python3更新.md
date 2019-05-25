@@ -1,5 +1,7 @@
 # Python3.7
 
+* [ ] test
+
 * [ ]  gpgme 01
 * [ ]  libxml2 01
 * [ ]  Python 02
