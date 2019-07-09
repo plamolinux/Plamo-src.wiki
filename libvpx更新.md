@@ -1,6 +1,6 @@
 # libvpx 更新
 
-* [*] libvpx
+* [x] libvpx
 * [ ] babl
 * [ ] ffmpeg
 * [ ] gegl
