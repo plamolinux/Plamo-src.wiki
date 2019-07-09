@@ -7,6 +7,7 @@ Welcome to the Plamo-src wiki!
 * [[glibc更新]]
 * [[pulseaudio更新]]
 * [[Python3更新]]
+* [[libvpx更新]]
 
 # メンテしてない文書
 
