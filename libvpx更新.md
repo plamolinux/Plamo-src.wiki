@@ -4,7 +4,7 @@
 * [x] babl
 * [x] ffmpeg
 * [x] gegl
-* [ ] gst_plugins_good
+* [x] gst_plugins_good
 * [ ] libquicktime
 * [ ] mplayer
 * [ ] vlc
