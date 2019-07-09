@@ -7,7 +7,7 @@
 * [x] gst_plugins_good
 * [ ] libquicktime
 * [ ] mplayer
-* [ ] vlc
+* [x] vlc
 * [ ] firefox
 * [ ] thunderbird
 * [ ] xine_lib
