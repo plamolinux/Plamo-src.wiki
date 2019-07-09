@@ -3,7 +3,7 @@
 * [x] libvpx
 * [x] babl
 * [ ] ffmpeg
-* [ ] gegl
+* [x] gegl
 * [ ] gst_plugins_good
 * [ ] libquicktime
 * [ ] mplayer
