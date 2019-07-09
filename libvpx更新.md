@@ -1,7 +1,7 @@
 # libvpx 更新
 
 * [x] libvpx
-* [ ] babl
+* [x] babl
 * [ ] ffmpeg
 * [ ] gegl
 * [ ] gst_plugins_good
