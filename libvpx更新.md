@@ -2,7 +2,7 @@
 
 * [x] libvpx
 * [x] babl
-* [ ] ffmpeg
+* [x] ffmpeg
 * [x] gegl
 * [ ] gst_plugins_good
 * [ ] libquicktime
