@@ -10,3 +10,4 @@
 * [ ] vlc
 * [ ] firefox
 * [ ] thunderbird
+* [ ] xine_lib
