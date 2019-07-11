@@ -8,6 +8,6 @@
 * [ ] libquicktime （特に依存していない、ffmpeg34に依存。BLFSにはffmpeg4にリンクできるパッチあり）
 * [ ] mplayer （特に依存していない）
 * [x] vlc
-* [ ] firefox
-* [ ] thunderbird
-* [ ] xine_lib
+* [ ] firefox （バージョンと設定による）
+* [ ] thunderbird （バージョンと設定による）
+* [x] xine_lib
