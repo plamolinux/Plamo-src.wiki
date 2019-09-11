@@ -7,6 +7,6 @@ libpoppler-glib.so.8 に依存しているものが多く、このライブラ�
 * ~~evince~~ （libpoppler-glib.so.8 に依存しているので大丈夫）
 * ~~graphviz~~ （libpoppler-glib.so.8 に依存しているので大丈夫）
 * inkscape
-* cups-filter
+* ~~cups-filter~~
   * qpdf (cups-filterが要求するバージョンに上げる必要があるかも）
 * texlive
