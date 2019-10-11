@@ -5,7 +5,7 @@ icuを更新するとライブラリバージョンが変わるため、依存�
 1. boost
 1. harfbuzz
 1. freetype （harfbuzz のビルド後に再度 freetype をビルドする必要あり）
-1. graphite2 （harfbuzz のビルド後に再度 freetype をビルドする必要あり）
+1. graphite2 （freetype, graphite2, harfbuzz はお互い依存してるので必要な順序で再ビルド必要）
 1. libical
 1. js52
 1. node
