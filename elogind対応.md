@@ -1,5 +1,8 @@
 # elogind 対応
 
+* Issue
+  - https://github.com/plamolinux/Plamo-src/issues/1278
+
 ## linux_pam
 
 `system-session` ファイルをデフォルト（linux_pam をインストールしただけの状態）では次のような内容にする（最新のelogindブランチのlinux_pamは対応済み）
