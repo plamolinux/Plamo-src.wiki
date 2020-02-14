@@ -8,6 +8,7 @@ Welcome to the Plamo-src wiki!
 * [[pulseaudio更新]]
 * [[Python3更新]]
 * [[libvpx更新]]
+* [[elogind対応]]
 
 # メンテしてない文書
 
