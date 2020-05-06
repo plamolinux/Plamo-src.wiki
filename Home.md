@@ -9,6 +9,7 @@ Welcome to the Plamo-src wiki!
 * [[Python3更新]]
 * [[libvpx更新]]
 * [[elogind対応]]
+* [[Firefox]]
 
 # メンテしてない文書
 
