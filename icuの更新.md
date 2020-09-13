@@ -3,7 +3,7 @@ icuを更新するとライブラリバージョンが変わるため、依存�
 
 1. icu
 1. boost
-  1. nghttp2
+    1. nghttp2
 1. harfbuzz
 1. freetype （harfbuzz のビルド後に再度 freetype をビルドする必要あり）
 1. graphite2 （freetype, graphite2, harfbuzz はお互い依存してるので必要な順序で再ビルド必要な可能性あり）
