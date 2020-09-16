@@ -16,7 +16,7 @@ icuを更新するとライブラリバージョンが変わるため、依存�
 1. dovecot
 1. php
 1. samba
-
+1. libvisio
 
 あとは
 1. firefox
