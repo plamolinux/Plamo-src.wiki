@@ -15,6 +15,7 @@ icuを更新するとライブラリバージョンが変わるため、依存�
 1. postfix
 1. dovecot
 1. php
+1. samba
 
 
 あとは
