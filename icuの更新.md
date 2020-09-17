@@ -10,13 +10,14 @@ icuを更新するとライブラリバージョンが変わるため、依存�
 1. libical
 1. js52
 1. node
+1. libvisio
+1. libcdr
 1. qt5
 1. texlive
 1. postfix
 1. dovecot
 1. php
 1. samba
-1. libvisio
 
 あとは
 1. firefox
