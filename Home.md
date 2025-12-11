@@ -10,6 +10,7 @@ Welcome to the Plamo-src wiki!
 * [[libvpx更新]]
 * [[elogind対応]]
 * [[Firefox]]
+* [[glibとgobject-introspection]]
 
 # メンテしてない文書
 
